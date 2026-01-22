@@ -1,13 +1,24 @@
-Now you can distribute your content in a more flexible way.
-If you relly on other's car mod resuorces, such as 3d model files(*.kn5) or sound banks, then you can avoid to redistibute files and "borrow" these resurces during mod installation.
+## Now you can distribute your content in a more flexible way.
 
-How does this work?
+If you relly on other's car mod resources, such as 3d model files(*.kn5) or sound banks, then you can avoid to redistibute files and "borrow" these resurces during mod installation.
+
+### Why?
+- So you able to publish only YOUR content.
+- Significantly reduce distributed file size.
+
+### How does this work?
+
+ContentManager (CM) starting from `v0.8.2790.39895` is able to get additional install instructions from your zip file.
+You can reuse existing on a PC content
+
 
 1. You need to put `.borrow` text file into root of your car mod zip file.
-2. 
+2. `.borrow` works at the ContentManager's ZIP scanner level and adds virtual files to the returned list of files before copy.
+3. ContentManager first copies borrowed files according to your instructions.
+4. Then ContentManager copies files from your zip .
 
 #
-example:
+### example:
 
 `aazg_porsche_991_carrera_s.zip` file content:
 - `aazg_porsche_991_carrera_s` folder
@@ -25,7 +36,7 @@ cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$
 ```
 every line is a file copy instruction:
 ```
-<what/resuorce/file.txt>: <your_car_mod_name/destination/new_file_name.md>
+<what/resuorce/file.ext>: <your_car_mod_name/destination/new_file_name.new_ext>
 ```
 
 Also you can use inline parameters, filtering required resources
