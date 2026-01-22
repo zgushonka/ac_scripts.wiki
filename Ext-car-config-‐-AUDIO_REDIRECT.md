@@ -17,3 +17,7 @@ CARS=tatuufa1, bmw_1m
 - Game will start with first sound files found.
 - If no sfx found, then game will start without car's sound.
 - You can remove sfx folder from your car mod.
+
+Ref:
+    Specify car to take audio from if car audio is missing (also, missing car audio no longer causes a crash)
+https://gist.github.com/gro-ove/3847bb8612b276a3f591ab0e4374525a
