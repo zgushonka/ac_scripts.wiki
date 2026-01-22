@@ -42,9 +42,9 @@ every line is a file copy instruction:
 Also you can use inline parameters, filtering required resources
 ```
 
-; params                      1                                 ⬇️
+; params                     1️⃣                                ⬇️
 cars/ks_porsche_991_carrera_s/*.png: aazg_porsche_991_carrera_s/$1.png
 
-; params                            1 2 3                                   ⬇️⬇️ ⬇️ 
+; params                           1️⃣2️⃣3️⃣                                 ⬇️⬇️ ⬇️ 
 cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$2.$3
 ```
