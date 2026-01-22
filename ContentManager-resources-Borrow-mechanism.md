@@ -22,7 +22,7 @@ Starting from Content Manager v0.8.2790.39895, CM can read additional installati
 You can create a car mod only with three files now: 
 1. `.borrow` will take all the resources from donor car mod.
 2. `data.acd` file with YOUR car data.
-3. `sfx\GUIDs.txt` soundmap file.
+3. `sfx\GUIDs.txt` soundmap file. (You can create it with CM)
 
 So your car mod zip might weight just several Kbs. Isn't it awesome?
 
