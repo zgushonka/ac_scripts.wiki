@@ -40,6 +40,22 @@ cars/ks_porsche_991_carrera_s/*.png: aazg_porsche_991_carrera_s/$1.png
 cars/ks_porsche_991_carrera_s/animations/*.ksanim: aazg_porsche_991_carrera_s/animations/$1.ksanim
 cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$2.$3 
 ```
+Let's check what the first line does:
+- CM will look for file `ks_porsche_991_carrera_s.bank` at it's path.
+- if found, make a copy of the file with the new name.
+
+Next lines:
+- all `*.kn5` files are going to be copied in your car mod folder with same names.
+- copy all `*.knh` files
+- copy all `*.png` files
+- copy animation files
+
+The last line:
+- copy all skins folder and files
+
+### Done
+
+
 every line is a file copy instruction:
 ```
 <what/resuorce/file.ext>: <your_car_mod_name/destination/new_file_name.new_ext>
