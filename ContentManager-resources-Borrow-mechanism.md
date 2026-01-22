@@ -5,7 +5,7 @@ If you rely on other car mod resources — such as 3D model files (*.kn5) or sou
 ### Why?
 - You only publish your own content.
 - Distributed file size is significantly smaller.
-- You can avoid manual istallation instructions.
+- You can avoid manual istallation instructions for your mod.
 - You can avoid writing and debugging install scripts yourself, and focus on your content.
 
 
