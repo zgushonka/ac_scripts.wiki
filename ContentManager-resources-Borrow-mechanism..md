@@ -8,7 +8,9 @@ How does this work?
 example:
 
 `aazg_porsche_991_carrera_s.zip` file content:
+
     - `aazg_porsche_991_carrera_s` folder
+
     - `.borrow` file
 
 `.borrow` file content:
