@@ -1,7 +1,7 @@
 ## Welcome to the ac_scripts wiki
 
 ### Docs:
-- [resources Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
+- [File resources Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
 
 ### Tools:
 - [Car Mod export 3D-to-AC in 3 clicks](https://www.youtube.com/watch?v=57a3QnL-i2s)
