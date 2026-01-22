@@ -1,6 +1,6 @@
 ## Now you can distribute your content in a more flexible way.
 
-If you rely on other car mod resources — such as 3D model files (*.kn5) or sound banks — you can avoid redistributing those files by borrowing them during mod installation.
+If you rely on other car mod resources — such as 3D model files (*.kn5) or sound banks — you can avoid redistributing those files by borrowing them during mod installation, using content already present on the user’s PC.
 
 ### Why?
 - You only publish your own content.
