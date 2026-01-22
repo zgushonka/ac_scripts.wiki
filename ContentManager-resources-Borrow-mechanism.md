@@ -51,7 +51,7 @@ cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$
 ```
 Let's check what the first line does:
 - CM will look for file `ks_porsche_991_carrera_s.bank` at it's path.
-- if found, make a copy of the file with the new name.
+- if found, makes a copy of the file with the new name.
 
 Next lines:
 - all `*.kn5` files are going to be copied in your car mod folder with same names.
