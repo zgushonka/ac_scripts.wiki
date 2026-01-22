@@ -10,7 +10,7 @@ If you rely on other car mod resources — such as 3D model files (*.kn5) or sou
 
 Starting from Content Manager v0.8.2790.39895, CM can read additional installation instructions from your mod’s ZIP file. This allows you to reuse content already present on the user’s PC.
 
-
+0. Your mod should use ZIP packer. Not 7-Zip or something.
 1. To enable this, place a .borrow text file in the root of your car mod ZIP.
 2. `.borrow` works at the ContentManager's ZIP scanner level and adds virtual files to the returned list of files before copy.
 3. Content Manager first copies the borrowed files according to your instructions, and then copies the files from your ZIP
