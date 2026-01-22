@@ -28,9 +28,11 @@ Installation via URL-link is also available.
 You can create a car mod only with three files now: 
 1. `.borrow` will take all the resources from donor car mod.
 2. `data.acd` file with YOUR car data.
-3. A `sfx\GUIDs.txt` soundmap file. (You can create it with CM)
+3. **A** `sfx\GUIDs.txt` soundmap file. (You can create it with CM)
+
 OR
-3. B You can use [AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
+
+3. **B** You can use [AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
 
 So your car mod zip might weight just several Kbs. Isn't it awesome?
 
