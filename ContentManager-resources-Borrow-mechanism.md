@@ -15,6 +15,8 @@ Starting from **ContentManager**(CM) v0.8.2790.39895, CM can read additional ins
 
 **The user simply downloads your ZIP file and drags it into Content Manager — that’s it.**
 
+Installation via URL-link is also available.
+
 ### How to use?
 
 0. Your mod should use **ZIP** packer. Not 7-Zip or something.
