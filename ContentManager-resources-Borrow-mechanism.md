@@ -21,7 +21,7 @@ Starting from Content Manager v0.8.2790.39895, CM can read additional installati
 ### Use case
 You can create a car mod only with two files now: 
 1. `.borrow` will take all the resources from donor car mod.
-2. 
+2. `data.acd` file with YOUR car data.
 
 #
 ### example:
