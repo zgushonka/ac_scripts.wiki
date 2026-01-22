@@ -33,7 +33,7 @@ You can create a car mod only with three files now:
 So your car mod zip might weight just several Kbs. Isn't it awesome?
 
 #
-### example:
+### Example:
 
 `aazg_porsche_991_carrera_s.zip` file content:
 - `aazg_porsche_991_carrera_s` folder
