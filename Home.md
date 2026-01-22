@@ -15,3 +15,9 @@
 - [Turbolasers](https://www.youtube.com/watch?v=4bJbGSfQuw4)
 - [X-Wing](https://www.youtube.com/watch?v=Xtzce_CQoyY)
 - [DeLorean](https://www.youtube.com/watch?v=ovkhKJjHbXg)
+
+
+#
+Check for more info: 
+
+https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki
