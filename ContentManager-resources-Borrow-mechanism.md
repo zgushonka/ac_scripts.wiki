@@ -46,3 +46,8 @@ cars/ks_porsche_991_carrera_s/*.png: aazg_porsche_991_carrera_s/$1.png
 ; params                           1️⃣2️⃣3️⃣                                 ⬇️⬇️ ⬇️ 
 cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$2.$3
 ```
+
+
+### Working example
+You can check this free mod as an example too:
+https://www.patreon.com/posts/porsche-boxster-143250527
