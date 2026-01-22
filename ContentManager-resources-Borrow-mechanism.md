@@ -1,21 +1,19 @@
 ## Now you can distribute your content in a more flexible way.
 
-If you relly on other's car mod resources, such as 3d model files(*.kn5) or sound banks, then you can avoid to redistibute files and "borrow" these resurces during mod installation.
+If you rely on other car mod resources — such as 3D model files (*.kn5) or sound banks — you can avoid redistributing those files by borrowing them during mod installation.
 
 ### Why?
-- So you able to publish only YOUR content.
-- Significantly reduce distributed file size.
+- You only publish your own content.
+- Distributed file size is significantly smaller.
 
-### How does this work?
+### How does it work?
 
-ContentManager (CM) starting from `v0.8.2790.39895` is able to get additional install instructions from your zip file.
-You can reuse existing on a PC content
+Starting from Content Manager v0.8.2790.39895, CM can read additional installation instructions from your mod’s ZIP file. This allows you to reuse content already present on the user’s PC.
 
 
-1. You need to put `.borrow` text file into root of your car mod zip file.
+1. To enable this, place a .borrow text file in the root of your car mod ZIP.
 2. `.borrow` works at the ContentManager's ZIP scanner level and adds virtual files to the returned list of files before copy.
-3. ContentManager first copies borrowed files according to your instructions.
-4. Then ContentManager copies files from your zip .
+3. Content Manager first copies the borrowed files according to your instructions, and then copies the files from your ZIP
 
 #
 ### example:
