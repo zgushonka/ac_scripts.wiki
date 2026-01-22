@@ -14,7 +14,7 @@ in `/cars/<mod>/extension/ext_config.ini`
 CARS=tatuufa1, bmw_1m
 ```
 
-- Game will start with first sound files found.
+- Game will start with a first sound files found.
 - If no sfx found, then game will start without car's sound.
 - You can remove sfx folder from your car mod.
 
