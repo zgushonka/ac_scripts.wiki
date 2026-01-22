@@ -73,7 +73,7 @@ cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$
 
 
 ### Working example
-You can check this free mod as an example too:
+You can check this free mod as an example:
 
 
 https://www.patreon.com/posts/porsche-boxster-143250527
