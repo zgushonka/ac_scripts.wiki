@@ -62,10 +62,10 @@ Next lines:
 The last line:
 - copy all skins folder and files
 
-### Done
+#### Done!
 
-
-every line is a file copy instruction:
+#
+Every line is a file copy instruction:
 ```
 <what/resuorce/file.ext>: <your_car_mod_name/destination/new_file_name.new_ext>
 ```
