@@ -1,11 +1,14 @@
-Welcome to the ac_scripts wiki!
+Welcome to the ac_scripts wiki
+
+
+
+Tools:
+- [Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
+- [Car Mod export 3D-to-AC in 3 clicks](https://www.youtube.com/watch?v=57a3QnL-i2s)
+- [Dummy scale](https://github.com/zgushonka/ac_scripts/wiki/Dummy-scale-fix)
 
 LUA Scripts Video Examples:
 - [Sound Mod - Prostir](https://www.youtube.com/watch?v=olognc2RYr8)
 - [Turbolasers](https://www.youtube.com/watch?v=4bJbGSfQuw4)
 - [X-Wing](https://www.youtube.com/watch?v=Xtzce_CQoyY)
 - [DeLorean](https://www.youtube.com/watch?v=ovkhKJjHbXg)
-
-Tools:
-- [Car Mod export 3D-to-AC in 3 clicks](https://www.youtube.com/watch?v=57a3QnL-i2s)
-- [Dummy scale](https://github.com/zgushonka/ac_scripts/wiki/Dummy-scale-fix)
