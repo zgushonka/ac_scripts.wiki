@@ -16,12 +16,15 @@ Starting from Content Manager v0.8.2790.39895, CM can read additional installati
 0. Your mod should use ZIP packer. Not 7-Zip or something.
 1. To enable this, place a .borrow text file in the root of your car mod ZIP.
 2. `.borrow` works at the ContentManager's ZIP scanner level and adds virtual files to the returned list of files before copy.
-3. Content Manager first copies the borrowed files according to your instructions, and then copies the files from your ZIP
+3. Content Manager first copies the borrowed files according to your instructions, and then copies the files from your ZIP.
 
 ### Use case
-You can create a car mod only with two files now: 
+You can create a car mod only with three files now: 
 1. `.borrow` will take all the resources from donor car mod.
 2. `data.acd` file with YOUR car data.
+3. `sfx\GUIDs.txt` soundmap file.
+
+So your car mod zip might weight just several Kbs. Isn't it awesome?
 
 #
 ### example:
