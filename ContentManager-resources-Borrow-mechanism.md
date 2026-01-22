@@ -5,6 +5,9 @@ If you rely on other car mod resources — such as 3D model files (*.kn5) or sou
 ### Why?
 - You only publish your own content.
 - Distributed file size is significantly smaller.
+- You can avoid manual istallation instructions.
+- You can avoid writing and debugging install scripts yourself, and focus on your content.
+
 
 ### How does it work?
 
@@ -14,6 +17,11 @@ Starting from Content Manager v0.8.2790.39895, CM can read additional installati
 1. To enable this, place a .borrow text file in the root of your car mod ZIP.
 2. `.borrow` works at the ContentManager's ZIP scanner level and adds virtual files to the returned list of files before copy.
 3. Content Manager first copies the borrowed files according to your instructions, and then copies the files from your ZIP
+
+### Use case
+You can create a car mod only with two files now: 
+1. `.borrow` will take all the resources from donor car mod.
+2. 
 
 #
 ### example:
@@ -50,4 +58,6 @@ cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$
 
 ### Working example
 You can check this free mod as an example too:
+
+
 https://www.patreon.com/posts/porsche-boxster-143250527
