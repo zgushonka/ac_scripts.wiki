@@ -63,7 +63,7 @@ Pleas note: Orient your nodes Z axis forward !
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/008_visors_mesh_hierarchy.png)
 
-Please note that original mesh (with deleted sun visors part needs to retain it's own hierarchy after `COCKPIT_HR`)
+Please note that original mesh (with deleted sun visors parts) needs to retain it's own hierarchy after `COCKPIT_HR`.
 
 ___
 For flow II you need to hide original mesh and insert newly created.
