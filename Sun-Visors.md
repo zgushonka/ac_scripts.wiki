@@ -2,7 +2,6 @@
 
 If you are making a car mod or upgrading existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
 
-Example: [Visor Demo](https://player.vimeo.com/video/1167102855)
 
 ___
 #### Prerequsists:
@@ -170,9 +169,6 @@ local durationSec = 0.5
 
 Please note: animation duration depends on your FPS, so real duration will vary a bit.
 
-Result:
-
-[Visor Demo 2](https://vimeo.com/1167103315)
 
 Thank you for reading.
 Hope this is helpfull.
