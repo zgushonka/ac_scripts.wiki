@@ -1,6 +1,6 @@
 # Making Sun Visors active via mouse click.
 
-If you making a car mod or upgrading one existing, then you can use this tutorial to make sun visors working and activated via mouse click.
+If you making a car mod or upgrading existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
 
 Example: [Visor Demo](https://player.vimeo.com/video/1167102855)
 
@@ -151,3 +151,15 @@ local function script_sunvisors(dt)
 end
 return script_sunvisors
 ```
+
+You can tune unfolded angle, and animation duration in lua file:
+```
+local maxAngle = 140
+local durationSec = 0.5
+```
+
+Please note: animation duration depends on your FPS, so real duration will vary a bit.
+
+Result:
+
+[Visor Demo 2](https://vimeo.com/1167103315)
