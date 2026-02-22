@@ -125,13 +125,13 @@ function StepMotor:setup(nodeName, meshName)
     self.nodeName = nodeName
     self.meshName = meshName
     self.node = ac.findNodes("{"..nodeName.."}")
-    self.isFolded = true
-    self.currStep = 0
     self.axis = axisX:clone()
     self.stepAngle = stepAngle
-    self.targetStep = 0
     self.unfoldedTargetSteps = unfoldedTargetSteps
+    self.targetStep = 0
+    self.currStep = 0
     self.counter = 0
+    self.isFolded = true
     return self
 end
 function StepMotor:update()
