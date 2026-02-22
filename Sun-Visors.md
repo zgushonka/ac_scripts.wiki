@@ -139,8 +139,8 @@ function StepMotor:update()
             return
         end
         self.isFolded = not self.isFolded
+        self.targetStep = self.isFolded and 0 or -self.unfoldedTargetSteps
     end
-    self.targetStep = self.isFolded and 0 or -self.unfoldedTargetSteps
     if self.targetStep == self.currStep then return end
     self:rotate()
 end
