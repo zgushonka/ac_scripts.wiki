@@ -1,6 +1,6 @@
 # Making Sun Visors active via mouse click.
 
-If you making a car mod or upgrading existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
+If you are making a car mod or upgrading existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
 
 Example: [Visor Demo](https://player.vimeo.com/video/1167102855)
 
