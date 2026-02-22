@@ -2,11 +2,8 @@
 
 If you making a car mod or upgrading one existing, then you can use this tutorial to make sun visors working and activated via mouse click.
 
-Example:
+Example: [Visor Demo](https://player.vimeo.com/video/1167102855)
 
-[![Visor Demo](sunVisor.mp4)](https://player.vimeo.com/video/1167102855)
-
-<div style="padding:64.55% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1167102855?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="sunVisor"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 ___
 #### Prerequsists:
 - you need understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
