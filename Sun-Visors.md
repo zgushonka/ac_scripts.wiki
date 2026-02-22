@@ -29,11 +29,11 @@ ___
 
 #### Setup new sun visors.
 
-- make visors mesh (or reuse existing)
+- make visors mesh (or reuse existing):
 
 ![visor](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor.png)
 
-- find visor axis, left and right.
+- find visor axis, left and right:
 
 ![visor holder](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor_handler.png)
 
@@ -44,24 +44,25 @@ ___
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/003_add_dummy.png)
 
-assembly:
+- assembly:
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/004_add_visor.png)
 
-remove or hide axis helper (we don't need it to export):
+- remove or hide axis helper (we don't need it to export):
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/005_remove_axis.png)
 
-- create node at `COCKPIT_HR` location and build objects hierarchy 
+- create node at `COCKPIT_HR` location and build objects hierarchy:
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/006_visors_scene.png)
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/007_visors_hierarchy.png)
 
-- for flow II your export might look like this
+- for flow II your export might look like this:
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/008_visors_mesh_hierarchy.png)
-pleasse note that original mesh (with deleted sun visors part needs to retain it's own hierarchy after `COCKPIT_HR`)
+
+Please note that original mesh (with deleted sun visors part needs to retain it's own hierarchy after `COCKPIT_HR`)
 
 ___
 For flow II you need to hide original mesh and insert newly created.
@@ -83,7 +84,7 @@ INSERT_AFTER = COCKPIT_HR
 
 - export scene to FBX
 - make kn5 file and put it in `extension` folder
-(please check export automation [here](https://www.youtube.com/watch?v=57a3QnL-i2s))
+(also please check export automation example [here](https://www.youtube.com/watch?v=57a3QnL-i2s))
 
 - add scripts to `extension` folder
 `ext_script.lua`:
