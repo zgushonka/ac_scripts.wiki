@@ -43,13 +43,21 @@ assembly:
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/004_add_visor.png)
 
-we need onlu mesh and dummy:
+remove or hide axis helper (we don't need it to export):
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/005_remove_axis.png)
 
-- create node at COCPIT_HR location and build objects hierarchy 
+- create node at `COCKPIT_HR` location and build objects hierarchy 
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/006_visors_scene.png)
+
+![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/007_visors_hierarchy.png)
+
+- for flow II your export might look like this
+
+![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/008_visors_mesh_hierarchy.png)
+pleasse note that original mesh (with deleted sun visors part needs to retain it's own hierarchy after `COCKPIT_HR`)
+
 
 - put mesh name in `ext_config.ini`:
 
