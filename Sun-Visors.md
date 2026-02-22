@@ -107,6 +107,7 @@ end
 -- Sun Visor
 -- by: zgshnk v1.06 2026 -- SPDX-License-Identifier: MIT
 -- Copyright (c) 2026 zgshnk
+-- Source link: https://github.com/zgushonka/ac_scripts/wiki/Sun-Visors
 
 local maxAngle = 140
 local durationSec = 0.5
