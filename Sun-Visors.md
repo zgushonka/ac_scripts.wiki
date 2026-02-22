@@ -87,7 +87,8 @@ INSERT_AFTER = COCKPIT_HR
 - make kn5 file and put it in `extension` folder
 (also please check export automation example [here](https://www.youtube.com/watch?v=57a3QnL-i2s))
 
-- add scripts to `extension` folder
+#### Scripts
+- add two scripts to `extension` folder
 
 `ext_script.lua`:
 ```lua
