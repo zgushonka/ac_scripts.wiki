@@ -2,8 +2,13 @@
 
 If you making a car mod or upgrading one existing, then you can use this tutorial to make sun visors working and activated via mouse click.
 
+Example:
+![Visor Demo](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/sunVisor.mp4)
+
+
 Prerequsists:
-- you need understand how car mods are assembled for AC. Please find more info here.
+- you need understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
+`...\SteamLibrary\steamapps\common\assettocorsa\sdk\dev\car_pipeline_2.0rev\`
 
 Replacing existing sun visors flow:
 
