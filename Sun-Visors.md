@@ -105,7 +105,7 @@ end
 `scr_sun_visors.lua`
 ```lua
 -- Sun Visor
--- by: zgshnk v1.05 2026 -- SPDX-License-Identifier: MIT
+-- by: zgshnk v1.06 2026 -- SPDX-License-Identifier: MIT
 -- Copyright (c) 2026 zgshnk
 
 local maxAngle = 140
