@@ -71,7 +71,7 @@ SKIP_FRAMES = 0
 [MODEL_REPLACEMENT_...]
 ACTIVE = 1
 FILE = bmw_m3_e30.kn5    ; `<Lod_A_filename>.kn5`
-HIDE = <mesh name>       ;
+HIDE = polymsh_extracted15_SUB4       ;
 INSERT = sun_visors.kn5
 INSERT_AFTER = COCKPIT_HR
 ```
