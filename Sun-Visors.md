@@ -16,8 +16,11 @@ ____
 You need to make sun visors meshes (separatley left and right) and nodes to control them.
 
 Possible use cases:
+
 I. You are working on mod from scratch, so you can edit 3d mesh as you need.
+
 II. Upgrading existing mod, so you want to add new functionality.
+
 
 For Flow I please add SunVisors control nodes named: `HLP_Sun_L` and `HLP_Sun_R`.
 
