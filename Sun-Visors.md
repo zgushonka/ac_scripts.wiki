@@ -170,6 +170,9 @@ local durationSec = 0.5
 Please note: animation duration depends on your FPS, so real duration will vary a bit.
 
 
+Result:
+https://jumpshare.com/share/8nBLEq1HOZ6SM4NROx43
+
 Thank you for reading.
 Hope this is helpfull.
  
