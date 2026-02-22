@@ -1,4 +1,12 @@
+# Making Sun Visors active via mouse click.
+
+If you making a car mod or upgrading one existing, then you can use this tutorial to make sun visors working and activated via mouse click.
+
+Prerequsists:
+- you need understand how car mods are assembled for AC. Please find more info here.
+
 Replacing existing sun visors flow:
+
 - store mesh name(s)
 - remove sun visors geo from original mesh
 - put mesh name in `ext_config.ini`:
@@ -16,12 +24,13 @@ INSERT = sun_visors.kn5
 INSERT_AFTER = COCKPIT_HR
 ```
 
-- setup new sun visors:
-	- make visors mesh (or reuse existing)
-	- find visor axis, left and right
-	- create LandR dummies
-	- orient them at visor's axes, and point Z axis forward 
-	- build objects hierarchy 
+#### Setup new sun visors
+
+- make visors mesh (or reuse existing)
+- find visor axis, left and right
+- create LandR dummies
+- orient them at visor's axes, and point Z axis forward 
+- build objects hierarchy 
 
 - export scene (with updated original mesh if needed)
 - make kn5 file and put it in `extension` folder
