@@ -58,8 +58,10 @@ remove or hide axis helper (we don't need it to export):
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/008_visors_mesh_hierarchy.png)
 pleasse note that original mesh (with deleted sun visors part needs to retain it's own hierarchy after `COCKPIT_HR`)
 
+___
+For flow II you need to hide original mesh and insert newly created.
 
-- put mesh name in `ext_config.ini`:
+- Update `ext_config.ini`:
 
 ```ini
 [SCRIPT_...]
@@ -74,11 +76,12 @@ INSERT = sun_visors.kn5
 INSERT_AFTER = COCKPIT_HR
 ```
 
-
-- export scene (with updated original mesh if needed)
+- export scene to FBX
 - make kn5 file and put it in `extension` folder
+(please check export automation [here](https://www.youtube.com/watch?v=57a3QnL-i2s))
 
-- add scripts
+- add scripts to `extension` folder
+`ext_script.lua`:
 ```lua
 -- Script assembly
 -- by: zgshnk -- SPDX-License-Identifier: MIT
@@ -91,6 +94,7 @@ function update(dt)
 end
 ```
 
+`scr_sun_visors.lua`
 ```lua
 -- Sun Visor
 -- by: zgshnk v1.05 2026 -- SPDX-License-Identifier: MIT
