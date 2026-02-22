@@ -1,0 +1,97 @@
+Replacing existing sun visors flow:
+- store mesh name(s)
+- remove sun visors geo from original mesh
+- put mesh name in `ext_config.ini`:
+
+```ini
+[SCRIPT_...]
+SCRIPT='ext_script.lua'
+SKIP_FRAMES = 0
+
+[MODEL_REPLACEMENT_...]
+ACTIVE = 1
+FILE = bmw_m3_e30.kn5    ; `<Lod_A_filename>.kn5`
+HIDE = <mesh name> ; 
+INSERT = sun_visors.kn5
+INSERT_AFTER = COCKPIT_HR
+```
+
+- setup new sun visors:
+	- make visors mesh (or reuse existing)
+	- find visor axis, left and right
+	- create LandR dummies
+	- orient them at visor's axes, and point Z axis forward 
+	- build objects hierarchy 
+
+- export scene (with updated original mesh if needed)
+- make kn5 file and put it in `extension` folder
+
+- add scripts
+```lua
+-- Script assembly
+-- by: zgshnk -- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 zgshnk
+local script_sun_visors  = require("scr_sun_visors")
+
+function update(dt)
+    if car.isAIControlled then return end
+    script_sun_visors(dt)
+end
+```
+
+```lua
+-- Sun Visor
+-- by: zgshnk v1.05 2026 -- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 zgshnk
+
+local maxAngle = 140
+local durationSec = 0.5
+--
+local maxAngleRad = const(math.rad(maxAngle))
+local targetFps = 100
+local axisX = vec3( 1, 0, 0)
+local unfoldedTargetSteps = const(durationSec * targetFps)
+local stepAngle = const(maxAngleRad / unfoldedTargetSteps)
+--
+---@class StepMotor
+local StepMotor = class('StepMotor')
+function StepMotor:setup(nodeName, meshName)
+    self.nodeName = nodeName
+    self.meshName = meshName
+    self.node = ac.findNodes("{"..nodeName.."}")
+    self.isFolded = true
+    self.currStep = 0
+    self.axis = axisX:clone()
+    self.stepAngle = stepAngle
+    self.targetStep = 0
+    self.unfoldedTargetSteps = unfoldedTargetSteps
+    self.counter = 0
+    return self
+end
+function StepMotor:update()
+    if ac.isMeshClicked(self.meshName) then
+        if self.counter == 0 then
+            self.counter = self.counter + 1
+            return
+        end
+        self.isFolded = not self.isFolded
+    end
+    self.targetStep = self.isFolded and 0 or -self.unfoldedTargetSteps
+    if self.targetStep == self.currStep then return end
+    self:rotate()
+end
+function StepMotor:rotate()
+    local dir = (self.targetStep < self.currStep) and -1 or 1
+    self.node:rotate(self.axis, self.stepAngle * dir)
+    self.currStep = self.currStep + dir
+end
+--
+local sunVisorL = StepMotor():setup('HLP_Sun_L', 'GEO_SunVisor_L')
+local sunVisorR = StepMotor():setup('HLP_Sun_R', 'GEO_SunVisor_R')
+local function script_sunvisors(dt)
+    if car.isAIControlled then return end
+    sunVisorL:update()
+    sunVisorR:update()
+end
+return script_sunvisors
+```
