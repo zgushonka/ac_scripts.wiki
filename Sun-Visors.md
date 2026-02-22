@@ -26,8 +26,11 @@ ___
 - find visor axis, left and right.
 ![visor holder](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor_handler.png)
 
+![visor's axis](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/002_handler_axis.png)
 
-- create LandR dummies
+- create Left and Right dummies
+!(https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/003_add_dummy.png)
+
 - orient them at visor's axes, and point Z axis forward 
 - build objects hierarchy 
 You need to make sun visors meshes (separatley left and right) and nodes to control them.
