@@ -12,12 +12,27 @@ ___
 
 ____
 ### Tutorial
-Replacing existing sun visors flow.
+Possible use cases:
+1. You are working on mod from scratch, so you can edit 3d mesh as you need.
+2. Upgrading existing mod, so you want to add new functionality.
 
-You need to detach sun visors meshes (separatley left and right) and 
+___
 
-- store mesh name(s) invovlved in sun visors. (sun visor, plastic parts etc)
-- remove sun visors geo from original mesh
+#### I. Setup new sun visors.
+
+- make visors mesh (or reuse existing)
+![visor](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor.png)
+
+- find visor axis, left and right.
+![visor holder](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor_handler.png)
+
+
+- create LandR dummies
+- orient them at visor's axes, and point Z axis forward 
+- build objects hierarchy 
+You need to make sun visors meshes (separatley left and right) and nodes to control them.
+
+
 - put mesh name in `ext_config.ini`:
 
 ```ini
@@ -28,18 +43,11 @@ SKIP_FRAMES = 0
 [MODEL_REPLACEMENT_...]
 ACTIVE = 1
 FILE = bmw_m3_e30.kn5    ; `<Lod_A_filename>.kn5`
-HIDE = <mesh name> ; 
+HIDE = <mesh name>       ;
 INSERT = sun_visors.kn5
 INSERT_AFTER = COCKPIT_HR
 ```
 
-#### Setup new sun visors
-
-- make visors mesh (or reuse existing)
-- find visor axis, left and right
-- create LandR dummies
-- orient them at visor's axes, and point Z axis forward 
-- build objects hierarchy 
 
 - export scene (with updated original mesh if needed)
 - make kn5 file and put it in `extension` folder
