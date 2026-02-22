@@ -53,10 +53,12 @@ ___
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/005_remove_axis.png)
 
 - create node at `COCKPIT_HR` location and build objects hierarchy:
+Pleas note: Orient your nodes Z axis forward !
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/006_visors_scene.png)
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/007_visors_hierarchy.png)
+
 
 - for flow II your export might look like this:
 
