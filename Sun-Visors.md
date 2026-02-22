@@ -12,29 +12,44 @@ ___
 
 ____
 ### Tutorial
-Possible use cases:
-1. You are working on mod from scratch, so you can edit 3d mesh as you need.
-2. Upgrading existing mod, so you want to add new functionality.
 
+You need to make sun visors meshes (separatley left and right) and nodes to control them.
+
+Possible use cases:
+I. You are working on mod from scratch, so you can edit 3d mesh as you need.
+II. Upgrading existing mod, so you want to add new functionality.
+
+For flow II you make a `kn5` file, only with your new objects. Later you'll insert it in a car using `ext_config.ini`.
 ___
 
 #### I. Setup new sun visors.
 
 - make visors mesh (or reuse existing)
+
 ![visor](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor.png)
 
 - find visor axis, left and right.
+
 ![visor holder](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/001_visor_handler.png)
 
 ![visor's axis](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/002_handler_axis.png)
 
-- create Left and Right dummies
+- add Left and Right dummies and axes center (only one presented on the image)
+- orient them at visor's axes, and point Z axis forward 
+
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/003_add_dummy.png)
 
-- orient them at visor's axes, and point Z axis forward 
-- build objects hierarchy 
-You need to make sun visors meshes (separatley left and right) and nodes to control them.
+assembly:
 
+![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/004_add_visor.png)
+
+we need onlu mesh and dummy:
+
+![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/005_remove_axis.png)
+
+- create node at COCPIT_HR location and build objects hierarchy 
+
+![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/006_visors_scene.png)
 
 - put mesh name in `ext_config.ini`:
 
