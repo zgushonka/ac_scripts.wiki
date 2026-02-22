@@ -3,6 +3,7 @@
 If you making a car mod or upgrading one existing, then you can use this tutorial to make sun visors working and activated via mouse click.
 
 Example:
+
 [![Visor Demo](sunVisor.mp4)](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/sunVisor.mp4)
 
 
