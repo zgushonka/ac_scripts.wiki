@@ -12,9 +12,11 @@ ___
 
 ____
 ### Tutorial
-Replacing existing sun visors flow:
+Replacing existing sun visors flow.
 
-- store mesh name(s)
+You need to detach sun visors meshes (separatley left and right) and 
+
+- store mesh name(s) invovlved in sun visors. (sun visor, plastic parts etc)
 - remove sun visors geo from original mesh
 - put mesh name in `ext_config.ini`:
 
