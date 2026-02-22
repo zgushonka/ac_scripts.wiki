@@ -75,8 +75,8 @@ SKIP_FRAMES = 0
 
 [MODEL_REPLACEMENT_...]
 ACTIVE = 1
-FILE = bmw_m3_e30.kn5    ; `<Lod_A_filename>.kn5`
-HIDE = polymsh_extracted15_SUB4       ;
+FILE = bmw_m3_e30.kn5            ; `<Lod_A_filename>.kn5`
+HIDE = polymsh_extracted15_SUB4  ; example name
 INSERT = sun_visors.kn5
 INSERT_AFTER = COCKPIT_HR
 ```
