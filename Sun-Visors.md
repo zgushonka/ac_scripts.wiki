@@ -7,11 +7,14 @@ Example:
 [![Visor Demo](sunVisor.mp4)](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/sunVisor.mp4)
 
 
-
-Prerequsists:
+___
+#### Prerequsists:
 - you need understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
 `...\SteamLibrary\steamapps\common\assettocorsa\sdk\dev\car_pipeline_2.0rev\`
 
+
+____
+### Tutorial
 Replacing existing sun visors flow:
 
 - store mesh name(s)
