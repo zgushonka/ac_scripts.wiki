@@ -4,7 +4,7 @@ If you are making a car mod or upgrading existing one, then you can use this tut
 
 Example: https://jumpshare.com/share/NLoiNhueYlvECNSQD37G
 ___
-#### Prerequsists:
+#### Prerequisites:
 - you need understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
 `...\SteamLibrary\steamapps\common\assettocorsa\sdk\dev\car_pipeline_2.0rev\`
 
