@@ -169,3 +169,7 @@ Please note: animation duration depends on your FPS, so real duration will vary 
 Result:
 
 [Visor Demo 2](https://vimeo.com/1167103315)
+
+Thank you for reading.
+Hope this is helpfull.
+ 
