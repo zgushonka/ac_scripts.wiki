@@ -21,7 +21,7 @@ I. You are working on mod from scratch, so you can edit 3d mesh as you need.
 II. Upgrading existing mod, so you want to add new functionality.
 
 
-For Flow I please add SunVisors mesh "GEO_SunVisor_L" and "GEO_SunVisor_L", and control nodes named: `HLP_Sun_L` and `HLP_Sun_R`. If you want to use other names, then please update corresponting strings in the `scr_sun_visors.lua` script.
+For Flow I please add SunVisors mesh `GEO_SunVisor_L` and `GEO_SunVisor_L`, and control nodes named: `HLP_Sun_L` and `HLP_Sun_R`. If you want to use other names, then please update corresponting strings in the `scr_sun_visors.lua` script.
 
 For flow II you also make a `kn5` file, with sinvisors. Later you'll insert it in a car using `ext_config.ini`.
 ___
