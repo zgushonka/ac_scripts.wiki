@@ -76,7 +76,7 @@ Every line is a file copy instruction:
 
 Also you can use inline parameters to include and/or filter required resources.
 ```
-; params                           1️⃣ 2️⃣ 3️⃣                                  ⬇️ ⬇️ ⬇️ 
+; params                          1️⃣ 2️⃣ 3️⃣                                 ⬇️ ⬇️ ⬇️ 
 cars/ks_porsche_991_carrera_s/skins/*/*.*: aazg_porsche_991_carrera_s/skins/$1/$2.$3
 
 ; params                      1️⃣                                 ⬇️
