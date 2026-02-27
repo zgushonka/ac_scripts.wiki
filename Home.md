@@ -11,14 +11,14 @@
 - [Car Mod export 3D-to-AC in 3 clicks](https://www.youtube.com/watch?v=57a3QnL-i2s)
 - [Dummy scale](https://github.com/zgushonka/ac_scripts/wiki/Dummy-scale-fix)
 
-### LUA Scripts Video Examples:
+### Lua Scripts Video Examples:
 - [Sound Mod - Prostir](https://www.youtube.com/watch?v=olognc2RYr8)
 - [Turbolasers](https://www.youtube.com/watch?v=4bJbGSfQuw4)
 - [X-Wing](https://www.youtube.com/watch?v=Xtzce_CQoyY)
 - [DeLorean](https://www.youtube.com/watch?v=ovkhKJjHbXg)
 
 
-#
-Check for more info: 
+
+For more information, see:
 
 https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki
