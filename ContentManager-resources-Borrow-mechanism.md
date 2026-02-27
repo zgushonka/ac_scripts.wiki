@@ -36,14 +36,14 @@ OR
 
 So your ZIP might be only a few kB. Isn't it awesome?
 
-#
+
 ### Example:
 
 `aazg_porsche_991_carrera_s.zip` file content:
 - `aazg_porsche_991_carrera_s` folder
 - `.borrow` file
 
-#
+
 `.borrow` file content:
 ```
 cars/ks_porsche_991_carrera_s/sfx/ks_porsche_991_carrera_s.bank: aazg_porsche_991_carrera_s/sfx/aazg_porsche_991_carrera_s.bank
@@ -68,7 +68,7 @@ The last line:
 
 #### Done!
 
-#
+
 Every line is a file copy instruction:
 ```
 <what/resource/file.ext>: <your_car_mod_name/destination/new_file_name.new_ext>
