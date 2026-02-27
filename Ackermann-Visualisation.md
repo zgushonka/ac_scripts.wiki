@@ -24,3 +24,6 @@ end
 
 ![example](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/ackermann/ackermann_test_02.jpg?raw=true)
 
+4. Don't forget to remove/disable script before CarMod release.
+
+Done.
