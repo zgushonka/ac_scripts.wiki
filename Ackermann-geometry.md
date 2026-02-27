@@ -11,7 +11,7 @@ You can try this track: https://www.overtake.gg/downloads/adac-slalom-track.5267
 
 1. You need to put [scr_ackermann.lua](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/ackermann/scr_ackermann.lua) into `data` folder of your car mod.
 
-2. To run script add lines into `script.lua`.
+2. To run script add these lines into `script.lua` (or create the file if it doesn't exist yet).
 
 ```
 -- Script assembly
