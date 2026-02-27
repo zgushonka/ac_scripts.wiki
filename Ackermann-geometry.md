@@ -5,7 +5,7 @@ LUA Scripts for drawing wheel lines so you can easily check Ackermann geometry i
 
 
 ### How to use
-0. For tests you need flat and horisontal area.
+0. For tests you need a flat and horisontal area.
 
 You can try this track: https://www.overtake.gg/downloads/adac-slalom-track.5267/
 
