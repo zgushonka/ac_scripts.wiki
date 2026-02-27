@@ -24,6 +24,11 @@ end
 
 ![example](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/ackermann/ackermann_test_02.jpg?raw=true)
 
-4. Don't forget to remove/disable script before CarMod release.
+4. You might need to offset rear axle line for some cars. In this case please add offset value in meters:
+```
+    scr_ackermann:draw(-1.0)
+```
+
+5. Don't forget to remove/disable script before CarMod release.
 
 Done.
