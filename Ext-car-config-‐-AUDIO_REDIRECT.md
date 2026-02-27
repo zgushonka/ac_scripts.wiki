@@ -2,7 +2,7 @@
 Car mods often include SFX files that you don’t own and that users must download and store. `AUDIO_REDIRECT` lets you reuse SFX from another installed car via ext_config.ini, reducing disk usage and GUID maintenance.
 
 Problem: disk space, GUIDs maintenance, ownership.
-Solution: reuse sfx files to from other existing mod via config.
+Solution: reuse sfx files from other existing mod via config.
 
 Use case:
 - If you're creating a car pack, of several variants of the same car.
