@@ -1,18 +1,18 @@
-# Making Sun Visors active via mouse click.
+# Enable sun visors via mouse click.
 
-If you are making a car mod or upgrading existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
+If you are making a car mod or upgrading an existing one, then you can use this tutorial to make sun visors working and activated via mouse click.
 
 Example: https://jumpshare.com/share/NLoiNhueYlvECNSQD37G
 ___
 #### Prerequisites:
-- you need understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
+- you need to understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
 `...\SteamLibrary\steamapps\common\assettocorsa\sdk\dev\car_pipeline_2.0rev\`
 
 
 ____
 ### Tutorial
 
-You need to make sun visors meshes (separatley left and right) and nodes to control them.
+You need to make sun visors meshes (separately left and right) and nodes to control them.
 
 Possible use cases:
 
@@ -21,9 +21,9 @@ I. You are working on mod from scratch, so you can edit 3d mesh as you need.
 II. Upgrading existing mod, so you want to add new functionality.
 
 
-For Flow I please add SunVisors mesh `GEO_SunVisor_L` and `GEO_SunVisor_L`, and control nodes named: `HLP_Sun_L` and `HLP_Sun_R`. If you want to use other names, then please update corresponting strings in the `scr_sun_visors.lua` script.
+For Flow I please add SunVisors mesh `GEO_SunVisor_L` and `GEO_SunVisor_R`, and control nodes named: `HLP_Sun_L` and `HLP_Sun_R`. If you want to use other names, then please update corresponding strings in the `scr_sun_visors.lua` script.
 
-For flow II you also make a `kn5` file, with sinvisors. Later you'll insert it in a car using `ext_config.ini`.
+For flow II you also make a `kn5` file, with sun visors. Later you'll insert it in a car using `ext_config.ini`.
 ___
 
 #### Setup new sun visors.
@@ -52,7 +52,7 @@ ___
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/005_remove_axis.png)
 
 - create node at `COCKPIT_HR` location and build objects hierarchy:
-Pleas note: Orient your nodes Z axis forward !
+Please note: Orient your nodes Z axis forward !
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/006_visors_scene.png)
 
@@ -63,7 +63,7 @@ Pleas note: Orient your nodes Z axis forward !
 
 ![](https://github.com/zgushonka/ac_scripts/blob/develop/tools/sun_visors/008_visors_mesh_hierarchy.png)
 
-Please note that original mesh (with deleted sun visors parts) needs to retain it's own hierarchy after `COCKPIT_HR`.
+Please note that original mesh (with deleted sun visors parts) needs to retain its own hierarchy after `COCKPIT_HR`.
 
 ___
 For flow II you need to hide original mesh and insert newly created.
@@ -175,5 +175,5 @@ Result:
 https://jumpshare.com/share/8nBLEq1HOZ6SM4NROx43
 
 Thank you for reading.
-Hope this is helpfull.
+Hope this is helpful.
  
