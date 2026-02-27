@@ -3,7 +3,12 @@
 LUA Scripts for drawing wheel lines so you can easily check Ackermann geometry in AssettoCorsa.
 
 
+
 ### How to use
+0. For tests you need flat and horisontal area.
+
+You can try this track: https://www.overtake.gg/downloads/adac-slalom-track.5267/
+
 1. You need to put [scr_ackermann.lua](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/ackermann/scr_ackermann.lua) into `data` folder of your car mod.
 
 2. To run script add lines into `script.lua`.
