@@ -1,4 +1,4 @@
-# Scrub trail and radius
+# Scrub radius and Caster Trail
 
 Lua script for drawing wheel lines so you can easily check scrub properties in Assetto Corsa.
 
