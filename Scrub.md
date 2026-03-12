@@ -10,8 +10,11 @@ Lua script for drawing wheel lines so you can easily check scrub properties in A
 You can try this track: https://www.overtake.gg/downloads/adac-slalom-track.5267/
 
 1. You need to put files into `data` folder of your car mod:
+
     1.a [scr_scrub.lua](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/scrub/scr_scrub.lua)
+
     1.b [scr_susp_ini_reader.lua](https://github.com/zgushonka/ac_scripts/blob/develop/scripts/scrub/scr_susp_ini_reader.lua)
+
 
 2. To run the script, add these lines into `script.lua` (or create the file if it doesn't exist yet).
 
