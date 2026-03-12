@@ -5,6 +5,7 @@
 - [Ext car config ‐ AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
 - [Sun Visors](https://github.com/zgushonka/ac_scripts/wiki/Sun-Visors)
 - [Ackermann geometry](https://github.com/zgushonka/ac_scripts/wiki/Ackermann-geometry)
+- [Scrub radius](https://github.com/zgushonka/ac_scripts/wiki/Scrub)
 
 
 ### Tools:
