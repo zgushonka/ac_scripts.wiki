@@ -5,7 +5,10 @@ If you are making a car mod or upgrading an existing one, then you can use this 
 Example: https://jumpshare.com/share/NLoiNhueYlvECNSQD37G
 ___
 #### Prerequisites:
-- you need to understand how car mods are assembled for AC. Please find more info in PDFs in your AssettoCorsa's folder:
+- you need to understand how car mods are assembled for AC. 
+- be able to work with 3d model and know for to export it to kn5
+
+Please find more info in PDFs in your AssettoCorsa's folder:
 `...\SteamLibrary\steamapps\common\assettocorsa\sdk\dev\car_pipeline_2.0rev\`
 
 
