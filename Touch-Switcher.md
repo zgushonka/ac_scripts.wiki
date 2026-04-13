@@ -146,5 +146,9 @@ function update(dt)
 end
 ```
 
+Done!
 
+***
+
+You can find existing Lua functions here: `...\SteamLibrary\steamapps\common\assettocorsa\extension\internal\lua-sdk\ac_car_cphys\lib.lua`
 
