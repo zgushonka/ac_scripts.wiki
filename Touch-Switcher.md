@@ -6,6 +6,10 @@ You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081
 
 Preconditions: some minimun mod making skills are reqired.
 
+All you need is to create an instance of `Toucher`, with mesh name and extra index:
+
+`local salonLight = Toucher('GEO_Light_InTop}', 0)`
+
 ```lua
 -- Touch Switcher
 -- by: zgshnk v1.04 2026 -- SPDX-License-Identifier: MIT
