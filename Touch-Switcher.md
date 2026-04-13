@@ -11,7 +11,12 @@ You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081
 #### Option 1
 All you need is to create an instance of `Toucher`, with mesh name and extra index:
 
-`local salonLight = Toucher('GEO_Light_InTop}', 16)`
+So here scrip will react on mesh named `GEO_Light_InTop`, and will switch `extraQ` flag.
+
+`local salonLight = Toucher('GEO_Light_InTop', 16)`
+
+
+
 instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
 
 ![alphabet](https://github.com/zgushonka/ac_scripts/blob/develop/img/LetterNumbers.png?raw=true)
