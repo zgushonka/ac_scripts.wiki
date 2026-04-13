@@ -109,7 +109,7 @@ end
 `scr_sun_visors.lua`
 ```lua
 -- Sun Visor
--- by: zgshnk v1.06 2026 -- SPDX-License-Identifier: MIT
+-- by: zgshnk v1.07 2026 -- SPDX-License-Identifier: MIT
 -- Copyright (c) 2026 zgshnk
 -- Source link: https://github.com/zgushonka/ac_scripts/wiki/Sun-Visors
 
@@ -124,7 +124,7 @@ local stepAngle = const(maxAngleRad / unfoldedTargetSteps)
 --
 ---@class StepMotor
 local StepMotor = class('StepMotor')
-function StepMotor:setup(nodeName, meshName)
+function StepMotor:initialize(nodeName, meshName)
     self.nodeName = nodeName
     self.meshName = meshName
     self.node = ac.findNodes("{"..nodeName.."}")
@@ -150,8 +150,8 @@ function StepMotor:rotate()
     self.currStep = self.currStep + dir
 end
 --
-local sunVisorL = StepMotor():setup('HLP_Sun_L', 'GEO_SunVisor_L')
-local sunVisorR = StepMotor():setup('HLP_Sun_R', 'GEO_SunVisor_R')
+local sunVisorL = StepMotor('HLP_Sun_L', 'GEO_SunVisor_L')
+local sunVisorR = StepMotor('HLP_Sun_R', 'GEO_SunVisor_R')
 local function script_sunvisors(dt)
     if car.isAIControlled then return end
     sunVisorL:update()
