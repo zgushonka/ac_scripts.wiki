@@ -9,26 +9,28 @@ You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081
 
 ### How to:
 #### Option 1
-All you need is to create an instance of `Toucher`, with mesh name and extra index:
+1. All you need is to create an instance of `Toucher`, with mesh name and extra index:
 
-So here scrip will react on mesh named `GEO_Light_InTop`, and will switch `extraQ` flag.
-
-`local salonLight = Toucher('GEO_Light_InTop', 16)`
-
-
-
-instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
+Instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
 
 ![alphabet](https://github.com/zgushonka/ac_scripts/blob/develop/img/LetterNumbers.png?raw=true)
 
+`local salonLight = Toucher('GEO_Light_InTop', 16)`
 
-and then add it to `function script_lightswitch`:
+So here scrip will react on mesh named `GEO_Light_InTop`, and will switch `extraQ` flag.
+
+
+
+
+2. and then add it to `function script_lightswitch`:
+
 ```lua
 local function script_lightswitch(dt)
     if car.isAIControlled then return end
     salonLight:updateExtra()
 end
 ```
+
 #### Option 2
 Instead of using extras
 
