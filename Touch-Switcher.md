@@ -16,6 +16,8 @@ You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081
 
 ### How to:
 
+You need to add and configure Lua script.
+
 #### Option 1
 
 1. All you need is to create an instance of `Toucher`, with mesh name and extra index:
@@ -152,6 +154,8 @@ Done!
 
 ***
 
-You can find existing Lua functions here: 
+1. To find mesh names please use Object inspector.
+
+2. You can find existing Lua functions here: 
 `...\SteamLibrary\steamapps\common\assettocorsa\extension\internal\lua-sdk\ac_car_cphys\lib.lua`
 
