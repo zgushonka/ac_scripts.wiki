@@ -10,6 +10,9 @@ All you need is to create an instance of `Toucher`, with mesh name and extra ind
 
 `local salonLight = Toucher('GEO_Light_InTop}', 0)`
 
+
+Full scrip example: `content/cars/your_car/extension/scr_touchswitch.lua`
+
 ```lua
 -- Touch Switcher
 -- by: zgshnk v1.04 2026 -- SPDX-License-Identifier: MIT
@@ -66,4 +69,28 @@ local function script_lightswitch(dt)
 end
 return script_lightswitch
 
+```
+
+
+also you need a ext_config.ini file with script launcher:
+
+```ini
+[SCRIPT_...]
+SCRIPT='ext_script.lua'
+```
+
+
+And Lua scripts assembly file (so you can other scripts here later)
+
+```lua
+-- Script assembly
+-- by: zgshnk -- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 zgshnk
+
+local scr_touchswitch   = require("scr_touchswitch")
+
+function update(dt)
+    if car.isAIControlled then return end
+    scr_touchswitch(dt)
+end
 ```
