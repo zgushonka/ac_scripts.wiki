@@ -1,11 +1,18 @@
 ## Mouse click reaction script.
-You can add extra interactivity to your car, for example by allowing buttons to respond to mouse clicks (convenient in VR).
+You can add extra interactivity to your AssettoCorsa's car mod, for example by allowing buttons to respond to mouse clicks (convenient in VR).
+
 This is especially convenient if you’re already using extra functions. You can also change the state of car flags that are accessible in Lua.
+
+
+***
 
 **Video demo**: https://www.youtube.com/watch?v=mw8SJOrV-uY
 You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081039
 
-**Preconditions**: some minimun mod making skills, and Lua skills are reqired.
+
+**Preconditions**: some minimum mod making skills, and Lua skills are reqired.
+
+***
 
 ### How to:
 #### Option 1
@@ -17,7 +24,7 @@ Instead of using extraA, extraB, extraC ... you use letter's index, starting fro
 
 `local salonLight = Toucher('GEO_Light_InTop', 16)`
 
-So here scrip will react on mesh named `GEO_Light_InTop`, and will switch `extraQ` flag.
+So here scrip will react on mesh named `GEO_Light_InTop`, and switch `extraQ` flag.
 
 2. and then add it to `function script_lightswitch`:
 
@@ -29,9 +36,9 @@ local function script_lightswitch(dt)
 end
 ```
 
-
+***
 #### Option 2
-Instead of using extras you can create function which will get an updated switch state for your disposal.
+Instead of using extras you can create function which will get an updated switcher state for your disposal.
 
 1. For example you are making hazard button reaction, so you create function to switch it's state:
 ```Lua
@@ -51,10 +58,10 @@ local function script_lightswitch(dt)
 end
 ```
 
-
+***
 
 ## Scrip example
-`content/cars/your_car/extension/scr_touchswitch.lua`
+`content/cars/<your_car>/extension/scr_touchswitch.lua`
 
 ```lua
 -- Touch Switcher
@@ -114,8 +121,9 @@ return script_lightswitch
 
 ```
 
+***
 
-Also you need a `ext_config.ini` file with script launcher:
+1. Also you must add the `ext_config.ini` file with script launcher:
 
 ```ini
 [SCRIPT_...]
@@ -123,7 +131,7 @@ SCRIPT='ext_script.lua'
 ```
 
 
-And Lua scripts assembly file `ext_script.lua` (so you can other scripts here later):
+2. And Lua scripts assembly file `ext_script.lua` (so you can other scripts here later):
 
 ```lua
 -- Script assembly
@@ -137,3 +145,6 @@ function update(dt)
     scr_touchswitch(dt)
 end
 ```
+
+
+
