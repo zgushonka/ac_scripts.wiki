@@ -2,7 +2,64 @@ You can add extra interactivity to your car, for example by allowing buttons to 
 This is especially convenient if you’re already using extra functions. You can also change the state of car flags that are accessible in Lua.
 
 Video demo: https://www.youtube.com/watch?v=mw8SJOrV-uY
+You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081039
+
+Preconditions: some minimun mod making skills are reqired.
 
 ```lua
+-- Touch Switcher
+-- by: zgshnk v1.04 2026 -- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 zgshnk
+
+---@class Toucher
+local Toucher = class('Toucher')
+function Toucher:initialize(meshName, channelIndex)
+    self.meshName = meshName
+    self.channelIndex = channelIndex or -1
+    self.isOn = false
+    return self
+end
+function Toucher:updateExtra()
+    if ac.isMeshClicked(self.meshName) then
+        self.isOn = not self.isOn
+        ac.setExtraSwitch(self.channelIndex, self.isOn)
+    end
+end
+function Toucher:updateWith(func)
+    if ac.isMeshClicked(self.meshName) then
+        self.isOn = not self.isOn
+        if func ~= nil then func(self.isOn) end
+    end
+end
+
+--- Part you need to congifure for your car (here you can find example from VAZ-2113 car)
+local lDoor    = Toucher('{ GEO_Door_Plastic_L_In, GEO_Door_Handle_L_Out }', 0)
+local rDoor    = Toucher('{ GEO_Door_Plastic_R_In, GEO_Door_Handle_R_Out }', 1)
+local lWindow  = Toucher('GEO_Door_WinKnob_L', 2)
+local rWindow  = Toucher('GEO_Door_WinKnob_R', 3)
+
+local rearDoor   = Toucher('GEO_Door_Glass_Rear_In', 4)
+local salonLight = Toucher('GEO_Light_InTop', 16)
+local magnitola  = Toucher('GEO_Magnitola_Knob', 15)
+local hazard     = Toucher('GEO_Hazard_Button')
+
+local function setHazards(isOn)
+    ac.setTurningLights(isOn and 3 or 0)
+end
+
+local function script_lightswitch(dt)
+    if car.isAIControlled then return end
+    lDoor:updateExtra()
+    rDoor:updateExtra()
+
+    lWindow:updateExtra()
+    rWindow:updateExtra()
+
+    rearDoor:updateExtra()
+    salonLight:updateExtra()
+    magnitola:updateExtra()
+    hazard:updateWith(setHazards)
+end
+return script_lightswitch
 
 ```
