@@ -1,5 +1,5 @@
-## Mouse click reaction script.
-You can add extra interactivity to your AssettoCorsa's car mod, for example by allowing buttons to respond to mouse clicks (convenient in VR).
+## Mouse click reaction script
+You can add extra interactivity to your Assetto Corsa car mod, for example by allowing buttons to respond to mouse clicks (convenient in VR).
 
 This is especially convenient if you’re already using extra functions. You can also change the state of car flags that are accessible in Lua.
 
@@ -10,23 +10,25 @@ This is especially convenient if you’re already using extra functions. You can
 You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081039
 
 
-**Preconditions**: some minimum mod making skills, and Lua skills are reqired.
+**Preconditions**: some basic mod-making and Lua skills are required.
 
 ***
 
 ### How to:
+
 #### Option 1
+
 1. All you need is to create an instance of `Toucher`, with mesh name and extra index:
 
-Instead of using extraA, extraB, extraC ... you use letter's index, starting from zero.
+Instead of using `extraA`, `extraB`, `extraC`, and so on, you use the letter index starting from zero.
 
 ![alphabet](https://github.com/zgushonka/ac_scripts/blob/develop/img/LetterNumbers.png?raw=true)
 
 `local salonLight = Toucher('GEO_Light_InTop', 16)`
 
-So here scrip will react on mesh named `GEO_Light_InTop`, and switch `extraQ` flag.
+Here, the scrip will react to the mesh named `GEO_Light_InTop` and switch the `extraQ` flag.
 
-2. and then add it to `function script_lightswitch`:
+2. Then add it to `function script_lightswitch`:
 
 ```lua
 local function script_lightswitch(dt)
@@ -38,9 +40,9 @@ end
 
 ***
 #### Option 2
-Instead of using extras you can create function which will get an updated switcher state for your disposal.
+Instead of using extras, you can create a function that receives the updated switch state for you to use.
 
-1. For example you are making hazard button reaction, so you create function to switch it's state:
+1. For example, if you want to make the hazard button react, create a function to switch its state:
 ```Lua
 local hazard = Toucher('GEO_Hazard_Button')
 
@@ -49,7 +51,7 @@ local function setHazards(isOn)
 end
 ```
 
-2. And again next step is to add it to `function script_lightswitch`:
+2. Then add it to `function script_lightswitch`:
 ```lua
 local function script_lightswitch(dt)
     if car.isAIControlled then return end
@@ -60,7 +62,7 @@ end
 
 ***
 
-## Scrip example
+## Script example
 `content/cars/<your_car>/extension/scr_touchswitch.lua`
 
 ```lua
@@ -89,7 +91,7 @@ function Toucher:updateWith(func)
     end
 end
 
---- Part you need to congifure for your car (here you can find example from VAZ-2113 car)
+--- Part you need to configure for your car (here you can find example from VAZ-2113 car)
 local lDoor    = Toucher('{ GEO_Door_Plastic_L_In, GEO_Door_Handle_L_Out }', 0)
 local rDoor    = Toucher('{ GEO_Door_Plastic_R_In, GEO_Door_Handle_R_Out }', 1)
 local lWindow  = Toucher('GEO_Door_WinKnob_L', 2)
@@ -123,7 +125,7 @@ return script_lightswitch
 
 ***
 
-1. Also you must add the `ext_config.ini` file with script launcher:
+1. Also you need to add the `ext_config.ini` file with the script launcher:
 
 ```ini
 [SCRIPT_...]
@@ -131,7 +133,7 @@ SCRIPT='ext_script.lua'
 ```
 
 
-2. And Lua scripts assembly file `ext_script.lua` (so you can other scripts here later):
+2. Then add the Lua script assembly file `ext_script.lua` so you can add other scripts here later:
 
 ```lua
 -- Script assembly
