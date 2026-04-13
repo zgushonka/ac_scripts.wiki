@@ -1,17 +1,33 @@
+## Mouse click reaction script.
 You can add extra interactivity to your car, for example by allowing buttons to respond to mouse clicks (convenient in VR).
 This is especially convenient if you’re already using extra functions. You can also change the state of car flags that are accessible in Lua.
 
-Video demo: https://www.youtube.com/watch?v=mw8SJOrV-uY
+**Video demo**: https://www.youtube.com/watch?v=mw8SJOrV-uY
 You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081039
 
-Preconditions: some minimun mod making skills are reqired.
+**Preconditions**: some minimun mod making skills are reqired.
 
+### How to:
+#### Option 1
 All you need is to create an instance of `Toucher`, with mesh name and extra index:
 
-`local salonLight = Toucher('GEO_Light_InTop}', 0)`
+`local salonLight = Toucher('GEO_Light_InTop}', 16)`
+instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
 
 
-Full scrip example: `content/cars/your_car/extension/scr_touchswitch.lua`
+
+and then add it to `function script_lightswitch`:
+```lua
+local function script_lightswitch(dt)
+    if car.isAIControlled then return end
+    salonLight:updateExtra()
+end
+```
+#### Option 2
+Instead of using extras
+
+## Scrip example
+`content/cars/your_car/extension/scr_touchswitch.lua`
 
 ```lua
 -- Touch Switcher
