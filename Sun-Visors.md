@@ -133,16 +133,11 @@ function StepMotor:setup(nodeName, meshName)
     self.unfoldedTargetSteps = unfoldedTargetSteps
     self.targetStep = 0
     self.currStep = 0
-    self.counter = 0
     self.isFolded = true
     return self
 end
 function StepMotor:update()
     if ac.isMeshClicked(self.meshName) then
-        if self.counter == 0 then
-            self.counter = self.counter + 1
-            return
-        end
         self.isFolded = not self.isFolded
         self.targetStep = self.isFolded and 0 or -self.unfoldedTargetSteps
     end
