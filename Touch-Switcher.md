@@ -5,13 +5,13 @@ This is especially convenient if you’re already using extra functions. You can
 **Video demo**: https://www.youtube.com/watch?v=mw8SJOrV-uY
 You can find this car here: https://www.patreon.com/posts/lada-samara-vaz-155081039
 
-**Preconditions**: some minimun mod making skills are reqired.
+**Preconditions**: some minimun mod making skills, and Lua skills are reqired.
 
 ### How to:
 #### Option 1
 1. All you need is to create an instance of `Toucher`, with mesh name and extra index:
 
-Instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
+Instead of using extraA, extraB, extraC ... you use letter's index, starting from zero.
 
 ![alphabet](https://github.com/zgushonka/ac_scripts/blob/develop/img/LetterNumbers.png?raw=true)
 
@@ -19,20 +19,39 @@ Instead of using extraA, extraB, extraC ... you use letter index, starting from 
 
 So here scrip will react on mesh named `GEO_Light_InTop`, and will switch `extraQ` flag.
 
-
-
-
 2. and then add it to `function script_lightswitch`:
 
 ```lua
 local function script_lightswitch(dt)
     if car.isAIControlled then return end
+
     salonLight:updateExtra()
 end
 ```
 
+
 #### Option 2
-Instead of using extras
+Instead of using extras you can create function which will get an updated switch state for your disposal.
+
+1. For example you are making hazard button reaction, so you create function to switch it's state:
+```Lua
+local hazard = Toucher('GEO_Hazard_Button')
+
+local function setHazards(isOn)
+    ac.setTurningLights(isOn and 3 or 0)
+end
+```
+
+2. And again next step is to add it to `function script_lightswitch`:
+```lua
+local function script_lightswitch(dt)
+    if car.isAIControlled then return end
+
+    hazard:updateWith(setHazards)
+end
+```
+
+
 
 ## Scrip example
 `content/cars/your_car/extension/scr_touchswitch.lua`
