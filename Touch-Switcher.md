@@ -14,6 +14,7 @@ All you need is to create an instance of `Toucher`, with mesh name and extra ind
 `local salonLight = Toucher('GEO_Light_InTop}', 16)`
 instead of using extraA, extraB, extraC ... you use letter index, starting from zero.
 
+![alphabet](https://github.com/zgushonka/ac_scripts/blob/develop/img/LetterNumbers.png?raw=true)
 
 
 and then add it to `function script_lightswitch`:
