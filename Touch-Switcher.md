@@ -72,7 +72,7 @@ return script_lightswitch
 ```
 
 
-also you need a ext_config.ini file with script launcher:
+Also you need a `ext_config.ini` file with script launcher:
 
 ```ini
 [SCRIPT_...]
@@ -80,7 +80,7 @@ SCRIPT='ext_script.lua'
 ```
 
 
-And Lua scripts assembly file (so you can other scripts here later)
+And Lua scripts assembly file `ext_script.lua` (so you can other scripts here later):
 
 ```lua
 -- Script assembly
