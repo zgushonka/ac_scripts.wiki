@@ -4,6 +4,7 @@
 - [File resources Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
 - [Ext car config ‐ AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
 - [Sun Visors](https://github.com/zgushonka/ac_scripts/wiki/Sun-Visors)
+- [Mouse Click on mesh reaction](https://github.com/zgushonka/ac_scripts/wiki/Touch-Switcher)
 
 
 ### Tools:
