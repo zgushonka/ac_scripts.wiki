@@ -1,5 +1,9 @@
 ## Welcome to the ac_scripts wiki
 
+***
+`Do not go where the path may lead, go instead where there is no path and leave a trail.`
+***
+
 ### Docs:
 - [File resources Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
 - [Ext car config ‐ AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
