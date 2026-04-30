@@ -1,4 +1,4 @@
-## Welcome to the ac_scripts wiki
+## Welcome to the trail of Assetto Corsa scripting.
 
 ***
 `Do not go where the path may lead, go instead where there is no path and leave a trail.`
