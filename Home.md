@@ -1,8 +1,5 @@
 ## Welcome to the trail of Assetto Corsa scripting.
 
-***
-`Do not go where the path may lead, go instead where there is no path and leave a trail.`
-***
 
 ### Docs:
 - [File resources Borrow mechanism](https://github.com/zgushonka/ac_scripts/wiki/ContentManager-resources-Borrow-mechanism)
@@ -29,3 +26,7 @@
 For more information, see:
 
 https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki
+
+***
+`Do not go where the path may lead, go instead where there is no path and leave a trail.`
+***
