@@ -30,7 +30,7 @@ You can create a car mod only with three files now:
 2. `data.acd` file with YOUR car data.
 3. **A** `sfx\GUIDs.txt` sound map file. (You can create it with CM)
 
-OR
+you can reuse sound with other option:
 
 3. **B** Alternatively, you can use [AUDIO_REDIRECT](https://github.com/zgushonka/ac_scripts/wiki/Ext-car-config-%E2%80%90-AUDIO_REDIRECT)
 
